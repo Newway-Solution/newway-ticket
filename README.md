@@ -53,10 +53,10 @@ https://newwaysolution.vn/phan-mem-ban-ve-khu-vui-choi
 
 ## Giải pháp liên quan
 
-* Newway PMS
-* Newway Golf
+* Newway PMS https://github.com/Newway-Solution/newway-pms
+* Newway Golf https://github.com/Newway-Solution/newway-golf
 * OTA Integration
-* Channel Manager
+* Channel Manager https://github.com/Newway-Solution/channel-manager
 
 Hotline: 0983 229 961
 
